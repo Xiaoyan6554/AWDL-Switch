@@ -1,0 +1,6 @@
+.DS_Store
+*.app/
+*.iconset/
+*.dSYM/
+*.zip
+.build/
